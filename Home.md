@@ -17,7 +17,9 @@ Based on the procedure of installing and running **django** applications as it i
 6. Activate the virtual environment by typing `source venv/bin/activate` in your terminal.
 7. Once activated, run the following command to install all the dependencies needed in the application `pip -r requirements.txt`.
 8. The application is configured to work with `sqlite` on the fly. However, you can change the database type using the following guidelines: [Django Database](https://docs.djangoproject.com/en/3.0/ref/databases/)
+
 9.Run the command `python3 manage.py migrate` to create the tables in your database.
+
 10. Run the command `python3 manage.py runserver` to run the application. Check in your browser by typing `127.0.0.1:8000`.
 
 
